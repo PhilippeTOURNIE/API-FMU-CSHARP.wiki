@@ -20,3 +20,7 @@ the licence is BSD.
 * FMUCTemplate    :  wrapper contains fmi functions in c++ and relay to api.
 
 
+### Schema
+
+API use MEF to load and run  FMUs Model. binairies must be  in this path  "\resource\myFMUcsharp.dll"
+
