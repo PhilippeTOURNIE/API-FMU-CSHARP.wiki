@@ -3,7 +3,7 @@
 >the goal of this project is to demonstrate the possibility to run a FMU Model write in C#. And use it in a simulation's soft. it is a Beta version which can run a  FMU Model in co-simulation or in model-exchange. 
 
 ### Technology
-This project is base on APi com for communicate with C++/Cc# and use MEF to discover FMU's Model. 
+This project is base on APi com for communicate with C++/C# and use MEF to discover FMU's Model. 
 
 ### Licence 
 the licence is BSD.
@@ -15,8 +15,8 @@ the licence is BSD.
 
 ### Structure of the solution
 
-* FMICharp        : FMI sdk in c#
-* FMUManageCsharp : API which manage the live of FMUs c# during the simulation and communicate with client FMU c++.
+* FMICharp        : FMI sdk in c#,
+* FMUManageCsharp : API which manage the live of FMUs c# during the simulation and communicate with client FMU c++,
 * FMUCTemplate    :  wrapper contains fmi functions in c++ and relay to api.
 
 
