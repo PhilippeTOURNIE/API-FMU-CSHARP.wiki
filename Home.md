@@ -24,3 +24,12 @@ the licence is BSD.
 
 API use MEF to load and run  FMUs Model. binairies must be  in this path  "\resource\myFMUcsharp.dll"
 
+### Improvement
+
+Tasks :
+* automation the creation of FMU C# (xml, GUID, and Name),
+* Unload Assembly after the simulation in API,
+
+### Contact
+philippe.tournie@cstb.fr
+
