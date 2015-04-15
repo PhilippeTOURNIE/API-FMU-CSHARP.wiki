@@ -22,6 +22,7 @@ the licence is BSD.
 
 ### Schema
 
+![Schema](https://github.com/PhilippeTOURNIE/API-FMU-CSHARP/blob/master/Doc/APIFMU.PNG)
 
 API use MEF to load and run  FMUs Model. binairies must be  in this path  "\resource\myFMUcsharp.dll"
 
